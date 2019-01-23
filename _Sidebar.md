@@ -2,8 +2,7 @@
 
 ### Services
 * [Config](https://github.com/Azure/remote-monitoring-services-java/tree/master/config)
-  * [API](Config-Api)
-<!-- ( * [Environment Variables](Config-Environment-Variables) )-->
+  * [API](Config-Api) <!-- ( * [Environment Variables](Config-Environment-Variables) )-->
 * [Device Telemetry](https://github.com/Azure/remote-monitoring-services-java/tree/master/device-telemetry)
   * [Home](Telemetry-Home)
   * API
