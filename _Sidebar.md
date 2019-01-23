@@ -5,6 +5,10 @@
 * [Device Telemetry](https://github.com/Azure/remote-monitoring-services-java/tree/master/device-telemetry)
   * [Home](Telemetry-Home)
   * API
+    * [Service](Telemtery-Service)
+    * [Messages](Telemetry-Messages)
+    * [Alarms](Telemetry-Alarms)
+    * [Rules](Telemetry-Rules)
 * [IoT Hub Manager](https://github.com/Azure/remote-monitoring-services-java/tree/master/iothub-manager)
   * API
     * [Devices](IoTHub-Manager-Devices-API)
