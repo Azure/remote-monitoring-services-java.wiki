@@ -3,7 +3,7 @@
 ### Services
 * [Config](https://github.com/Azure/remote-monitoring-services-java/tree/master/config)
 * [Device Telemetry](https://github.com/Azure/remote-monitoring-services-java/tree/master/device-telemetry)
-  * Home
+  * [Home](Telemetry-Home)
   * API
 * [IoT Hub Manager](https://github.com/Azure/remote-monitoring-services-java/tree/master/iothub-manager)
   * API
