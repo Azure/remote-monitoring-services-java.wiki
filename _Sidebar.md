@@ -15,3 +15,5 @@
     * [Jobs]
     * [Deployments]
 * [Storage](https://github.com/Azure/remote-monitoring-services-java/tree/master/storage-adapter)
+  * API
+    * [Storage](Storage-Values-API)
