@@ -17,6 +17,3 @@ This service gets config solutions, User, Device Group and Actions from storage 
 ### Components
 1. Web Service: API for the UI to retrieve a list of tables and request data from specific tables
 
-### Dependencies
-1. DocumentDB Storage
-1. Key Value Storage Service
